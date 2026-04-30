@@ -11,7 +11,7 @@ body {
   align-items: center;
 }
 
-h1 {
+#page-header {
   background-color: rgb(185, 1, 1);
   position: fixed;
   width: 100%;
@@ -37,7 +37,9 @@ h2 {
   color: rgb(185, 1, 1);
   background-color: rgb(216, 216, 216);
   width: fit-content;
+  border: solid 3px white;
   border-radius: 30px;
+ 
 }
 
 .add-course-container input {
@@ -159,3 +161,14 @@ input {
 }
 
 /* accordion styles */
+
+#collapseOne {
+  background-color: white;
+  
+}
+
+.accordion-button {
+  background-color: white;
+  padding: 0;
+  border: none;
+}
