@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  background-color: rgb(185, 1, 1);
+  position: fixed;
+  width: 100%;
+  padding: 20px;
+  color: white;
+  margin: 0;
+  text-align: center;
+  box-shadow: 10px 10px 40px rgba(69, 69, 69, 0.3);
+}
+
+h2 {
+  padding-left: 20px;
+}
+
+.add-course-container {
+  display: flex;
+  flex-direction: row;
+  transform: translate(0%, 1120%);
+  position: fixed;
+  gap: 20px;
+  align-items: center;
+  margin-top: 20px;
+  color: rgb(185, 1, 1);
+  background-color: rgb(216, 216, 216);
+  width: fit-content;
+  border-radius: 30px;
+}
+
+.add-course-container input {
+  height: 30px;
+  border: none;
+  width: 300px;
+  border-radius: 15px;
+  padding-left: 20px;
+}
+
+.add-btn {
+  background-color: rgb(185, 1, 1);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  margin-right: 20px;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: rgb(216, 1, 1);
+  cursor: pointer;
+}
+
+.add-btn:active {
+  background-color: rgb(65, 0, 0);
+}
+
+.course-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  border-radius: 10px, 0px, 0px, 10px;
+  border: solid 2px rgb(185, 1, 1);
+  border-radius: 15px;
+}
+
+.course-container h2 {
+  background-color: rgb(185, 1, 1);
+  width: 100%;
+  color: white;
+  padding: 15px;
+  margin: 0;
+  border-radius: 13px 13px 0px 0px;
+}
+
+.add-to-log {
+  background-color: rgb(185, 1, 1);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 15px;
+  margin-right: 20px;
+  transition: 0.3s;
+}
+
+.add-to-log:hover {
+  background-color: rgb(216, 1, 1);
+  cursor: pointer;
+}
+
+.score-input {
+  width: fit-content;
+  border: none;
+  background-color: rgb(235, 235, 235);
+}
+
+.score-input {
+  border: none;
+  width: 40px;
+}
+
+.assignment-div {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.add-assignment {
+  width: 90%;
+}
+
+p {
+  margin: 0px;
+  display: inline-block;
+  font-size: 30px;
+  color: grey;
+}
+
+input {
+  height: 30px;
+}
+
+.courses-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 100px;
+  gap: 20px;
+  padding: 20px;
+}
+
+.course-container-h3 {
+  font-size: 24px;
+  margin: 0px;
+}
+
+@media (max-width: 900px) {
+  .courses-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .courses-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* accordion styles */
